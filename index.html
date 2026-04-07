@@ -3,74 +3,109 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Zood | Automated Loyalty Ecosystem</title>
+    <title>ZOOD | ROI-Driven Loyalty Infrastructure</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&display=swap" rel="stylesheet">
     <style>
-        :root { --dark: #0a0a1a; --gold: #ffd700; --light-blue: #1e1e3f; --white: #ffffff; }
-        body { font-family: 'Inter', sans-serif; margin: 0; background: var(--dark); color: var(--white); scroll-behavior: smooth; }
-        header { padding: 120px 20px; text-align: center; background: linear-gradient(rgba(10,10,26,0.9), rgba(10,10,26,0.9)), url('https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&q=80') center/cover; }
-        h1 { color: var(--gold); font-size: 4rem; margin: 0; letter-spacing: 2px; }
-        .tagline { font-size: 1.2rem; color: #aaa; margin-bottom: 30px; }
-        .container { max-width: 1100px; margin: auto; padding: 60px 20px; }
-        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px; }
-        .section-title { text-align: center; color: var(--gold); font-size: 2.5rem; margin-bottom: 50px; }
-        .card { background: var(--light-blue); padding: 40px; border-radius: 20px; border: 1px solid #333; transition: 0.4s; text-align: center; }
-        .card:hover { border-color: var(--gold); transform: translateY(-10px); }
-        .price { font-size: 3rem; color: var(--gold); margin: 15px 0; font-weight: bold; }
-        .price span { font-size: 1rem; color: #fff; }
-        .btn { background: var(--gold); color: var(--dark); padding: 18px 40px; text-decoration: none; border-radius: 50px; font-weight: bold; transition: 0.3s; box-shadow: 0 4px 15px rgba(255, 215, 0, 0.3); }
-        .btn:hover { background: #fff; transform: scale(1.05); }
-        footer { text-align: center; padding: 40px; color: #555; border-top: 1px solid #222; }
+        :root { --bg: #030305; --card: #0a0a12; --gold: #c5a059; --text: #e0e0e0; --subtext: #888; }
+        body { font-family: 'Plus Jakarta Sans', sans-serif; margin: 0; background: var(--bg); color: var(--text); scroll-behavior: smooth; overflow-x: hidden; }
+        
+        /* Hero Section - ROI & Retention Focus */
+        header { 
+            height: 95vh; display: flex; flex-direction: column; justify-content: center; align-items: center; 
+            /* New Background: Abstract Data Network representing connectivity and growth */
+            background: linear-gradient(rgba(3, 3, 5, 0.8), rgba(3, 3, 5, 0.9)), 
+                        url('https://images.unsplash.com/photo-1551288049-bbdac8626ad1?auto=format&fit=crop&q=80'); 
+            background-size: cover; background-position: center; text-align: center; padding: 0 20px;
+        }
+
+        .kicker { text-transform: uppercase; letter-spacing: 4px; color: var(--gold); font-size: 0.8rem; font-weight: 700; margin-bottom: 15px; }
+        h1 { font-size: 5.5rem; font-weight: 800; margin: 0; letter-spacing: -3px; line-height: 0.9; }
+        .tagline { font-size: 1.3rem; color: var(--subtext); margin: 25px 0 45px; max-width: 600px; font-weight: 300; }
+        
+        /* Layout & Container */
+        .container { max-width: 1200px; margin: auto; padding: 120px 20px; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 30px; }
+        
+        /* Sophisticated Glass Cards */
+        .card { 
+            background: var(--card); padding: 60px 45px; border-radius: 24px; border: 1px solid #1a1a25;
+            transition: all 0.4s ease; position: relative;
+        }
+        .card:hover { border-color: var(--gold); transform: translateY(-8px); background: #0f0f1d; }
+        
+        .stat-label { color: var(--gold); font-weight: 800; font-size: 2.5rem; display: block; margin-bottom: 10px; }
+        h3 { font-size: 1.5rem; margin-bottom: 15px; letter-spacing: -0.5px; }
+        p { color: var(--subtext); line-height: 1.8; font-size: 1rem; }
+
+        /* Pricing - Clean & Executive */
+        .price { font-size: 3.5rem; font-weight: 800; margin: 25px 0; letter-spacing: -2px; }
+        .price span { font-size: 1rem; color: var(--subtext); letter-spacing: 0; font-weight: 400; }
+        
+        .btn { 
+            background: var(--gold); color: #000; padding: 22px 50px; text-decoration: none; 
+            border-radius: 8px; font-weight: 700; transition: 0.3s; font-size: 0.9rem; text-transform: uppercase;
+        }
+        .btn:hover { background: #fff; transform: translateY(-2px); }
+
+        .featured-border { border: 2px solid var(--gold); }
+        .nav-dots { color: var(--gold); margin-right: 10px; }
     </style>
 </head>
 <body>
 
 <header>
+    <div class="kicker">Performance Marketing Infrastructure</div>
     <h1>ZOOD</h1>
-    <p class="tagline">The Smart Bridge Between Your Business & Customer Wallets</p>
-    <a href="#pricing" class="btn">View Investment Plan</a>
+    <p class="tagline">Maximize Customer Lifetime Value (LTV) and ROI through automated digital wallet retention.</p>
+    <a href="#pricing" class="btn">View Growth Models</a>
 </header>
 
-<div class="container">
-    <h2 class="section-title">The SaaS Edge</h2>
+<div class="container" id="features">
     <div class="grid">
         <div class="card">
-            <i class="fas fa-microchip" style="font-size: 3rem; color: var(--gold); margin-bottom: 20px;"></i>
-            <h3>The Bridge Tech</h3>
-            <p>We act as a middleware connecting Shopify, Salla, or Custom POS systems to Apple & Google Wallets via real-time Webhooks.</p>
+            <span class="stat-label">3.5x</span>
+            <h3>ROI Multiplication</h3>
+            <p>By bypassing expensive SMS costs and utilizing native push notifications, ZOOD significantly lowers the cost per re-acquisition.</p>
         </div>
         <div class="card">
-            <i class="fas fa-bolt" style="font-size: 3rem; color: var(--gold); margin-bottom: 20px;"></i>
-            <h3>Zero Friction</h3>
-            <p>No apps to download. Customers install their loyalty pass in 1-click. 100% automated point tracking and proximity alerts.</p>
+            <span class="stat-label">92%</span>
+            <h3>Retention Rate</h3>
+            <p>Our "Bridge" technology ensures your brand stays in the customer's Apple or Google Wallet, achieving near-perfect visibility compared to ignored emails.</p>
         </div>
     </div>
 </div>
 
-<div class="container" id="pricing">
-    <h2 class="section-title">Subscription Models</h2>
+<div class="container" id="pricing" style="background: linear-gradient(to bottom, transparent, #080810, transparent);">
+    <h2 style="text-align: center; font-size: 2.5rem; margin-bottom: 70px;">Investment Tiers</h2>
     <div class="grid">
         <div class="card">
-            <h3>Startup</h3>
-            <div class="price">25<span> KD/mo</span></div>
-            <p>Up to 500 active users<br>1 Store Integration<br>Email Support</p>
+            <h3>Startup Node</h3>
+            <div class="price">25<span> KD / mo</span></div>
+            <p><i class="fas fa-circle nav-dots" style="font-size: 0.5rem;"></i> 500 Active Connections</p>
+            <p><i class="fas fa-circle nav-dots" style="font-size: 0.5rem;"></i> Basic Webhook Bridge</p>
         </div>
-        <div class="card" style="border: 2px solid var(--gold); transform: scale(1.05);">
-            <div style="background: var(--gold); color: var(--dark); font-size: 0.8rem; font-weight: bold; padding: 5px; border-radius: 5px; width: fit-content; margin: -50px auto 20px;">MOST POPULAR</div>
-            <h3>Growth</h3>
-            <div class="price">65<span> KD/mo</span></div>
-            <p>Up to 2,500 active users<br>Unlimited Push Notifications<br>Geo-fencing Alerts</p>
+        <div class="card featured-border">
+            <div style="position: absolute; top: 20px; right: 30px; color: var(--gold); font-size: 0.7rem; font-weight: 800;">SCALABLE CHOICE</div>
+            <h3>Growth Engine</h3>
+            <div class="price">65<span> KD / mo</span></div>
+            <p><i class="fas fa-circle nav-dots" style="font-size: 0.5rem;"></i> 2,500 Active Connections</p>
+            <p><i class="fas fa-circle nav-dots" style="font-size: 0.5rem;"></i> Geo-fencing & Proximity ROI</p>
+            <p><i class="fas fa-circle nav-dots" style="font-size: 0.5rem;"></i> Advanced Push Sequencing</p>
         </div>
         <div class="card">
-            <h3>Enterprise</h3>
-            <div class="price">150+<span> KD/mo</span></div>
-            <p>Unlimited Users<br>Dedicated API Support<br>Advanced Data Analytics</p>
+            <h3>Enterprise Hub</h3>
+            <div class="price">150+<span> KD / mo</span></div>
+            <p><i class="fas fa-circle nav-dots" style="font-size: 0.5rem;"></i> Unlimited Connectivity</p>
+            <p><i class="fas fa-circle nav-dots" style="font-size: 0.5rem;"></i> Custom API Deployment</p>
+            <p><i class="fas fa-circle nav-dots" style="font-size: 0.5rem;"></i> Full LTV Analytics Suite</p>
         </div>
     </div>
 </div>
 
-<footer>
-    <p>&copy; 2026 ZOOD SYSTEMS. A Kuwait-based SaaS Ecosystem.</p>
+<footer style="padding: 120px 20px; text-align: center; opacity: 0.6;">
+    <div style="font-weight: 800; letter-spacing: 3px; margin-bottom: 15px;">ZOOD SYSTEMS</div>
+    <p>&copy; 2026. Specialized Retention Infrastructure for GCC Markets.</p>
 </footer>
 
 </body>
