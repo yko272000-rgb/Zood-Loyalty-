@@ -10,102 +10,118 @@
         :root { --bg: #030305; --card: #0a0a12; --gold: #c5a059; --text: #e0e0e0; --subtext: #888; }
         body { font-family: 'Plus Jakarta Sans', sans-serif; margin: 0; background: var(--bg); color: var(--text); scroll-behavior: smooth; overflow-x: hidden; }
         
-        /* Hero Section - ROI & Retention Focus */
+        /* Hero Section */
         header { 
             height: 95vh; display: flex; flex-direction: column; justify-content: center; align-items: center; 
-            /* New Background: Abstract Data Network representing connectivity and growth */
-            background: linear-gradient(rgba(3, 3, 5, 0.8), rgba(3, 3, 5, 0.9)), 
+            background: linear-gradient(rgba(3, 3, 5, 0.85), rgba(3, 3, 5, 0.95)), 
                         url('https://images.unsplash.com/photo-1551288049-bbdac8626ad1?auto=format&fit=crop&q=80'); 
             background-size: cover; background-position: center; text-align: center; padding: 0 20px;
         }
 
         .kicker { text-transform: uppercase; letter-spacing: 4px; color: var(--gold); font-size: 0.8rem; font-weight: 700; margin-bottom: 15px; }
         h1 { font-size: 5.5rem; font-weight: 800; margin: 0; letter-spacing: -3px; line-height: 0.9; }
-        .tagline { font-size: 1.3rem; color: var(--subtext); margin: 25px 0 45px; max-width: 600px; font-weight: 300; }
+        .tagline { font-size: 1.3rem; color: var(--subtext); margin: 25px 0 45px; max-width: 650px; font-weight: 300; line-height: 1.6; }
         
-        /* Layout & Container */
         .container { max-width: 1200px; margin: auto; padding: 120px 20px; }
         .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 30px; }
         
-        /* Sophisticated Glass Cards */
+        .section-header { text-align: center; margin-bottom: 80px; }
+        .section-header h2 { font-size: 2.5rem; letter-spacing: -1px; }
+
         .card { 
             background: var(--card); padding: 60px 45px; border-radius: 24px; border: 1px solid #1a1a25;
-            transition: all 0.4s ease; position: relative;
+            transition: all 0.4s ease; position: relative; display: flex; flex-direction: column;
         }
         .card:hover { border-color: var(--gold); transform: translateY(-8px); background: #0f0f1d; }
         
-        .stat-label { color: var(--gold); font-weight: 800; font-size: 2.5rem; display: block; margin-bottom: 10px; }
-        h3 { font-size: 1.5rem; margin-bottom: 15px; letter-spacing: -0.5px; }
+        h3 { font-size: 1.6rem; margin-bottom: 15px; letter-spacing: -0.5px; color: #fff; }
         p { color: var(--subtext); line-height: 1.8; font-size: 1rem; }
 
-        /* Pricing - Clean & Executive */
-        .price { font-size: 3.5rem; font-weight: 800; margin: 25px 0; letter-spacing: -2px; }
+        .price { font-size: 3.5rem; font-weight: 800; margin: 25px 0; letter-spacing: -2px; color: #fff; }
         .price span { font-size: 1rem; color: var(--subtext); letter-spacing: 0; font-weight: 400; }
         
         .btn { 
-            background: var(--gold); color: #000; padding: 22px 50px; text-decoration: none; 
-            border-radius: 8px; font-weight: 700; transition: 0.3s; font-size: 0.9rem; text-transform: uppercase;
+            background: var(--gold); color: #000; padding: 22px 30px; text-decoration: none; 
+            border-radius: 8px; font-weight: 700; transition: 0.3s; font-size: 0.9rem; 
+            text-transform: uppercase; text-align: center; margin-top: auto;
         }
         .btn:hover { background: #fff; transform: translateY(-2px); }
 
-        .featured-border { border: 2px solid var(--gold); }
-        .nav-dots { color: var(--gold); margin-right: 10px; }
+        .featured-border { border: 2px solid var(--gold); box-shadow: 0 10px 40px rgba(197, 160, 89, 0.05); }
+        .feature-icon { font-size: 2rem; color: var(--gold); margin-bottom: 25px; display: block; }
     </style>
 </head>
 <body>
 
 <header>
-    <div class="kicker">Performance Marketing Infrastructure</div>
+    <div class="kicker">Retention Infrastructure</div>
     <h1>ZOOD</h1>
-    <p class="tagline">Maximize Customer Lifetime Value (LTV) and ROI through automated digital wallet retention.</p>
-    <a href="#pricing" class="btn">View Growth Models</a>
+    <p class="tagline">Scale your business by optimizing Customer Lifetime Value through automated digital wallet ecosystems.</p>
+    <a href="#pricing" class="btn">Explore Growth Models</a>
 </header>
 
-<div class="container" id="features">
+<div class="container" id="value-drivers">
+    <div class="section-header">
+        <h2>Strategic Value Drivers</h2>
+        <p>Advanced bridge technology built for the GCC market.</p>
+    </div>
     <div class="grid">
         <div class="card">
-            <span class="stat-label">3.5x</span>
-            <h3>ROI Multiplication</h3>
-            <p>By bypassing expensive SMS costs and utilizing native push notifications, ZOOD significantly lowers the cost per re-acquisition.</p>
+            <i class="fas fa-chart-line feature-icon"></i>
+            <h3>ROI Optimization</h3>
+            <p>Significant reduction in marketing overhead. ZOOD utilizes native push notifications to drive repeat sales at a fraction of traditional SMS/Email costs.</p>
         </div>
         <div class="card">
-            <span class="stat-label">92%</span>
-            <h3>Retention Rate</h3>
-            <p>Our "Bridge" technology ensures your brand stays in the customer's Apple or Google Wallet, achieving near-perfect visibility compared to ignored emails.</p>
+            <i class="fas fa-fingerprint feature-icon"></i>
+            <h3>Persistent Presence</h3>
+            <p>Our infrastructure ensures your brand remains in the customer's native Apple & Google Wallet, securing high-impact lock-screen visibility.</p>
+        </div>
+        <div class="card">
+            <i class="fas fa-network-wired feature-icon"></i>
+            <h3>Middleware Sync</h3>
+            <p>Seamlessly connect Shopify, Salla, or Custom POS systems to the mobile wallet via ultra-low latency Webhook integration.</p>
         </div>
     </div>
 </div>
 
 <div class="container" id="pricing" style="background: linear-gradient(to bottom, transparent, #080810, transparent);">
-    <h2 style="text-align: center; font-size: 2.5rem; margin-bottom: 70px;">Investment Tiers</h2>
+    <div class="section-header">
+        <h2>Investment Tiers</h2>
+        <p>Flexible scaling models designed for rapid enterprise growth.</p>
+    </div>
     <div class="grid">
         <div class="card">
             <h3>Startup Node</h3>
             <div class="price">25<span> KD / mo</span></div>
-            <p><i class="fas fa-circle nav-dots" style="font-size: 0.5rem;"></i> 500 Active Connections</p>
-            <p><i class="fas fa-circle nav-dots" style="font-size: 0.5rem;"></i> Basic Webhook Bridge</p>
+            <p><i class="fas fa-check" style="color: var(--gold); margin-right: 10px;"></i> 500 Active Connections</p>
+            <p style="margin-bottom: 40px;"><i class="fas fa-check" style="color: var(--gold); margin-right: 10px;"></i> Core Webhook Integration</p>
+            <a href="https://wa.me/96555127889?text=Hello%20Zood%20Team,%20I%20am%20interested%20in%20the%20Startup%20Node%20plan." class="btn">Select Startup</a>
         </div>
+        
         <div class="card featured-border">
             <div style="position: absolute; top: 20px; right: 30px; color: var(--gold); font-size: 0.7rem; font-weight: 800;">SCALABLE CHOICE</div>
             <h3>Growth Engine</h3>
             <div class="price">65<span> KD / mo</span></div>
-            <p><i class="fas fa-circle nav-dots" style="font-size: 0.5rem;"></i> 2,500 Active Connections</p>
-            <p><i class="fas fa-circle nav-dots" style="font-size: 0.5rem;"></i> Geo-fencing & Proximity ROI</p>
-            <p><i class="fas fa-circle nav-dots" style="font-size: 0.5rem;"></i> Advanced Push Sequencing</p>
+            <p><i class="fas fa-check" style="color: var(--gold); margin-right: 10px;"></i> 2,500 Active Connections</p>
+            <p><i class="fas fa-check" style="color: var(--gold); margin-right: 10px;"></i> Geo-fencing & Proximity ROI</p>
+            <p style="margin-bottom: 40px;"><i class="fas fa-check" style="color: var(--gold); margin-right: 10px;"></i> Advanced Push Sequencing</p>
+            <a href="https://wa.me/96555127889?text=Hello%20Zood%20Team,%20I%20am%20interested%20in%20the%20Growth%20Engine%20plan." class="btn">Select Growth</a>
         </div>
+        
         <div class="card">
             <h3>Enterprise Hub</h3>
             <div class="price">150+<span> KD / mo</span></div>
-            <p><i class="fas fa-circle nav-dots" style="font-size: 0.5rem;"></i> Unlimited Connectivity</p>
-            <p><i class="fas fa-circle nav-dots" style="font-size: 0.5rem;"></i> Custom API Deployment</p>
-            <p><i class="fas fa-circle nav-dots" style="font-size: 0.5rem;"></i> Full LTV Analytics Suite</p>
+            <p><i class="fas fa-check" style="color: var(--gold); margin-right: 10px;"></i> Unlimited Scale Capacity</p>
+            <p><i class="fas fa-check" style="color: var(--gold); margin-right: 10px;"></i> Dedicated Private API Hub</p>
+            <p style="margin-bottom: 40px;"><i class="fas fa-check" style="color: var(--gold); margin-right: 10px;"></i> Performance Analytics Suite</p>
+            <a href="https://wa.me/96555127889?text=Hello%20Zood%20Team,%20I%20am%20interested%20in%20the%20Enterprise%20Hub%20plan." class="btn">Select Enterprise</a>
         </div>
     </div>
 </div>
 
-<footer style="padding: 120px 20px; text-align: center; opacity: 0.6;">
-    <div style="font-weight: 800; letter-spacing: 3px; margin-bottom: 15px;">ZOOD SYSTEMS</div>
-    <p>&copy; 2026. Specialized Retention Infrastructure for GCC Markets.</p>
+<footer style="padding: 120px 20px; text-align: center; border-top: 1px solid #111;">
+    <div style="font-weight: 800; letter-spacing: 5px; color: var(--gold); margin-bottom: 20px; font-size: 1.2rem;">ZOOD</div>
+    <p>&copy; 2026 ZOOD SYSTEMS. Proprietary SaaS Infrastructure. Kuwait City.</p>
 </footer>
 
 </body>
